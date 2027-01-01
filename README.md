@@ -322,6 +322,21 @@ The [widget package](src/main/java/com/ejo/ui/element/widget) provides interacti
 
 The setting-oriented components are organized in the [settingwidget package](src/main/java/com/ejo/ui/element/widget/settingwidget). They are useful for building application preferences, simulation controls, parameter editors and other interactive tools.
 
+### Widget Gallery
+
+The screenshots below were captured from a Java desktop demo running AppNexus with LWJGL and OpenGL. The gallery uses the framework's own widgets, shapes, and text elements to compose an example interface.
+
+![AppNexus toggle, slider, and progress bar widgets](img/widgets-settings.png)
+
+*Settings and value controls: enabled and disabled toggles, a slider, and a progress bar.*
+
+![AppNexus button and joystick widgets](img/widgets-controls.png)
+
+*Action and directional controls: buttons and a joystick.*
+
+The colors, layout, and separate text labels are configured by the demo; the controls themselves are rendered by AppNexus.
+
+
 ## Managers and Handlers
 
 ### Scene managers
